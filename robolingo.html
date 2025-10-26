@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RoboLingo — Learn English with Roblox!</title>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --main-red: #E02727;
+    --light-bg: #fff8f8;
+    --dark: #111;
+    --green: #10B981;
+    --blue: #2563EB;
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light-bg);
+    margin: 0;
+    color: var(--dark);
+  }
+  header {
+    background: var(--main-red);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 6px solid #9c1010;
+  }
+  header h1 {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2.6rem;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+  header p {
+    font-size: 1rem;
+    margin-top: 5px;
+  }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background: #fff;
+    border-bottom: 2px solid #eee;
+  }
+  nav a {
+    padding: 10px 14px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--main-red);
+  }
+  nav a:hover {
+    background: var(--main-red);
+    color: #fff;
+    border-radius: 8px;
+  }
+  main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+  }
+  section {
+    background: #fff;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+  h2 {
+    color: var(--main-red);
+    margin-top: 0;
+  }
+  .instructions {
+    background: #fff0f0;
+    border-left: 5px solid var(--main-red);
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+  .exercise {
+    margin-top: 10px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 10px;
+  }
+  .question {
+    margin-bottom: 10px;
+  }
+  .btn {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .btn:hover { background: #059669; }
+  .score {
+    background: #e0f2fe;
+    border-left: 5px solid var(--blue);
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 8px;
+    display: none;
+  }
+  iframe, img.thumbnail {
+    border-radius: 10px;
+    margin-top: 8px;
+    width: 100%;
+  }
+  footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+    padding: 15px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>RoboLingo</h1>
+  <p>Learn English with Roblox! — Level: 6th Grade Intermediate</p>
+</header>
+
+<nav>
+  <a href="#reading">Reading</a>
+  <a href="#grammar">Grammar</a>
+  <a href="#listening">Listening</a>
+  <a href="#about">About</a>
+</nav>
+
+<main>
+
+<section id="reading">
+  <h2>📖 Reading Lessons</h2>
+  <p class="instructions">Read the story carefully. Then click the right answer! Each story teaches new words from Roblox and Saudi culture.</p>
+
+  <h3>Lesson 1 — The Virtual Souk</h3>
+  <p>Ahmed visits a Roblox world that looks like a Saudi souk. He sells colorful rugs and lamps. One player asks, “How much is this rug?” Ahmed answers politely, “It’s ten coins.” They learn new words like <b>souk</b> (market) and <b>trade</b> (exchange). Ahmed enjoys talking in English while learning about culture. He thanks the buyer and waves goodbye.</p>
+
+  <div class="exercise">
+    <div class="question">1. What is a souk?</div>
+    <label><input type="radio" name="r1q1" value="a">A market</label><br>
+    <label><input type="radio" name="r1q1" value="b">A game</label><br>
+    <label><input type="radio" name="r1q1" value="c">A car</label><br>
+
+    <div class="question">2. How much was the rug?</div>
+    <label><input type="radio" name="r1q2" value="a">Ten coins</label><br>
+    <label><input type="radio" name="r1q2" value="b">Five coins</label><br>
+
+    <div class="question">3. True or False: Ahmed speaks Arabic only.</div>
+    <label><input type="radio" name="r1q3" value="a">True</label><br>
+    <label><input type="radio" name="r1q3" value="b">False</label><br>
+
+    <button class="btn" onclick="scoreReading1()">Check Answers</button>
+    <div id="r1score" class="score"></div>
+  </div>
+</section>
+
+<section id="grammar">
+  <h2>🧩 Grammar Time</h2>
+  <p class="instructions">Read the rule, look at the example, then answer the questions!</p>
+
+  <h3>Lesson 1 — Past Simple</h3>
+  <p>We use the past simple to talk about things that happened before. Example: “Ahmed <b>played</b> Roblox yesterday.”</p>
+
+  <div class="exercise">
+    <div class="question">1. Choose the correct sentence.</div>
+    <label><input type="radio" name="g1q1" value="a">Ahmed play Roblox yesterday.</label><br>
+    <label><input type="radio" name="g1q1" value="b">Ahmed played Roblox yesterday.</label><br>
+
+    <div class="question">2. The past of “go” is:</div>
+    <label><input type="radio" name="g1q2" value="a">goes</label><br>
+    <label><input type="radio" name="g1q2" value="b">went</label><br>
+
+    <button class="btn" onclick="scoreGrammar1()">Check Answers</button>
+    <div id="g1score" class="score"></div>
+  </div>
+</section>
+
+<section id="listening">
+  <h2>🎧 Listening Fun</h2>
+  <p class="instructions">Watch or listen carefully, then answer! (Videos are examples — you can replace them later.)</p>
+
+  <h3>Lesson 1 — Welcome Message</h3>
+  <iframe height="260" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Sample video" allowfullscreen></iframe>
+  <p>“Welcome to RoboLingo World! Today you will learn greetings and how to be kind online.”</p>
+
+  <div class="exercise">
+    <div class="question">1. What do we learn today?</div>
+    <label><input type="radio" name="l1q1" value="a">Greetings</label><br>
+    <label><input type="radio" name="l1q1" value="b">Math</label><br>
+
+    <div class="question">2. True or False: We should be kind online.</div>
+    <label><input type="radio" name="l1q2" value="a">True</label><br>
+    <label><input type="radio" name="l1q2" value="b">False</label><br>
+
+    <button class="btn" onclick="scoreListening1()">Check Answers</button>
+    <div id="l1score" class="score"></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>ℹ️ About RoboLingo</h2>
+  <p>RoboLingo helps Saudi 6th graders practice English through fun Roblox lessons! You can read stories, learn grammar, and listen to videos about kindness and teamwork.</p>
+  <p><b>Made by:</b> Your team for the CALL Final Project.</p>
+  <p><b>Images & Videos:</b> Free educational use from Unsplash and YouTube.</p>
+</section>
+
+<footer>
+  © 2025 RoboLingo — Learn English the Fun Way! 🌟
+</footer>
+
+<script>
+  function scoreReading1() {
+    const correct = {r1q1:'a', r1q2:'a', r1q3:'b'};
+    let score=0;
+    for (let q in correct) {
+      const ans = document.querySelector(`input[name="${q}"]:checked`);
+      if (ans && ans.value===correct[q]) score++;
+    }
+    const result=document.getElementById('r1score');
+    result.style.display='block';
+    result.textContent=`You got ${score}/3 correct!`;
+  }
+
+  function scoreGrammar1() {
+    const correct = {g1q1:'b', g1q2:'b'};
+    let score=0;
+    for (let q in correct) {
+      const ans=document.querySelector(`input[name="${q}"]:checked`);
+      if(ans&&ans.value===correct[q])score++;
+    }
+    const r=document.getElementById('g1score');
+    r.style.display='block';
+    r.textContent=`You got ${score}/2 correct!`;
+  }
+
+  function scoreListening1() {
+    const correct = {l1q1:'a', l1q2:'a'};
+    let score=0;
+    for(let q in correct){
+      const ans=document.querySelector(`input[name="${q}"]:checked`);
+      if(ans&&ans.value===correct[q])score++;
+    }
+    const r=document.getElementById('l1score');
+    r.style.display='block';
+    r.textContent=`You got ${score}/2 correct!`;
+  }
+</script>
+
+</body>
+</html>
